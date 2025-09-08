@@ -1,1 +1,1 @@
-# Edunet-ai
+# Edututor-ai
